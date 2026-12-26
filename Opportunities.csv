@@ -1,0 +1,63 @@
+﻿ID,Industry,Problem hypothesis,Buyer,Present alternative,Possible limitation,Product,Revenue,Competition,Build difficulty,Sales difficulty,Decision
+M01,Schools,Public documents drift across pages,Agency with 5+ campuses,Free checker,Alerts leave follow-up to others,Owner register and completion proof,Annual bundle,High,Low,Low,S3
+M02,Schools,Walk-ins break teacher slots,Multi-stream school,Timetabled PTM,Families wait across rooms,Assisted multi-room queue,Event fee,High,Medium,Medium,S9
+M03,Schools,Uneven emergency cover,Academic coordinator,ZeroClash,Existing tool may suffice,Fairness review and absence simulation,Setup,High,Medium,Medium,Configure
+M04,Schools,Transfer certificate stalls,Registrar,ERP request,Bus and library clearance outside office,No-dues desk handoff,Campus licence,High,Medium,Medium,Test delays
+M05,Schools,Sibling pickup changes,Transport lead,Bus app,Office cannot confirm last edit,Authorised change desk,Annual,High,High,High,Avoid safety exposure
+M06,Schools,Admissions go unanswered,Small chain,Enquiry CRM,Unassigned follow-ups,Callback ageing list,Per branch,High,Low,Medium,Configure
+M07,Schools,Exam moderation repeats edits,Exam controller,ERP marks export,Conflicting grade versions,Pre-release comparison,Term fee,High,Medium,High,Avoid child data
+M08,Schools,Repeated policy questions,School office,Circulars,Old policy conflicts,Versioned bilingual answer index,Annual,High,Medium,Medium,Test with adults
+M09,Schools,Repairs lost between shifts,Estate head,Register,No confirmation of repeat faults,Room QR and reopen log,Campus fee,High,Low,Medium,Configure
+M10,Schools,Physical stock diverges,Science department,Stock book,Shared equipment movements,Offline custody audit,Annual stocktake,Medium,Medium,Medium,Project only
+M11,Schools,Fragmented parent login,School group,Branded ERP,Migration and duplicate updates,White-label responsive shell,Licence,High,High,High,Reject
+M12,Hospitals,Service closure proof weak,Equipment contractor,CMMS,Customer portal may duplicate work,Cross-site proof reconciliation,Contract fee,Medium,High,High,S10
+M13,Hospitals,Unknown discharge handoff,Floor administrator,HIS status,Last blocker unclear,Clerical task board,Annual site,High,High,High,Defer
+M14,Hospitals,Multiple waiting rooms,OPD manager,Token display,No coordination across departments,Shared nonclinical ticket path,Counter fee,High,High,High,Reject
+M15,Hospitals,Lost visitors,Facilities director,Signs,Temporary route changes,QR accessible route cards,Setup and updates,Medium,Medium,Medium,Project only
+M16,Hospitals,Bed turnover gaps,Housekeeping supervisor,Bed module,Team handoff not confirmed,Cleaning release acknowledgement,Ward fee,High,High,High,Defer
+M17,Hospitals,Repeat facility complaints,Quality lead,Helpdesk,Duplicates hide recurring cause,Location clusters and reopen log,Site fee,High,Medium,High,Configure
+M18,Hospitals,Roster swaps go unrecorded,HR manager,Shift software,Managers lack change audit,Staff swap approval view,Per staff,High,High,High,Avoid
+M19,Hospitals,Missing nonclinical vendor papers,Procurement,Vendor master,Expired attachments stall renewal,Document intake and owner reminders,Annual vendor band,High,Medium,High,Interview
+M20,Diagnostics,External statuses disagree,Multi-lab desk,LIS dashboard,Different partner identifiers,Exception reconciliation,Per hub,High,High,High,S6
+M21,Diagnostics,Collection route overruns,Home collection operator,Dispatch apps,Hard time windows,Dispatch simulation,Per route,High,High,High,Defer
+M22,Diagnostics,Partial panels trigger calls,Lab manager,Report link,Pending tests unclear,Authorised timestamp page,Per order,High,Medium,High,Bundle only
+M23,Diagnostics,Courier handoff disputes,Lab network,Barcode scan,Two custody systems,Transfer discrepancy log,Per branch,High,High,High,Defer
+M24,Clinics,Unfilled cancellations,Busy multi-chair dental clinic,Reception calls,Short notice,Opt-in standby desk,Per location,High,Medium,Medium,Test only high volume
+M25,Clinics,Routine follow-up admin,Specialist group,Practice suite,Poor template use,Reminder setup and audit,Implementation,High,Medium,Medium,Configure
+M26,Food,Changed quantity disputed,Office caterer,Chat and quote,Kitchen and billing differ,Versioned meal sign-off,Monthly kitchen fee,High,Low,Medium,S2
+M27,Food,Topping confusion,Pizzeria,POS modifiers,Visual clarity unknown,Layered browser preview,Setup plus menu care,High,Medium,Medium,Test on paper
+M28,Food,Split table requests,Cafe,POS split,Group choices hard to combine,Shared cart with locked close,Per table,High,High,Medium,Reject
+M29,Food,Peak walkaway,Popular eatery,Waitlist,Customers leave silently,SMS return confirmation,Monthly,High,Low,Medium,Only if peak loss
+M30,Food,Direct repeat weak,Regional chain,Aggregator,Traffic not portable,Consent-based reorder page,Per completed order,High,High,High,Defer
+M31,Food,Stock-out mismatch,Multi-outlet kitchen,POS and aggregators,Separate availability updates,Daily unavailable-item comparison,Per outlet,High,High,High,Test exports
+M32,Food,Prep waste,Buffet operator,Production sheet,No reason for surplus,Batch yield ledger,Monthly kitchen,High,Medium,Medium,Manual trial
+M33,Food,Language confusion,Tourist cafe,Printed menu,Changes stale,Approved multilingual menu,Menu update fee,High,Low,Low,Project only
+M34,Food,Loyalty discounts leak,Owner group,POS coupon,Redemptions not reconciled,Store campaign margin audit,Campaign fee,High,Medium,Medium,Configure
+M35,Automotive,Supplement work dispute,Multi-bay garage,WhatsApp estimate,Revision differs from invoice,Approval-to-bill redline,Per garage,High,Medium,Medium,S7
+M36,Automotive,Part ETA unknown,Body shop,Job card,Supplier promise separate,Parts blocker and ETA board,Monthly,High,Medium,Medium,Test
+M37,Automotive,Warranty return lost,Parts dealer,OEM portal,No internal custody trail,Return handover log,Per branch,Medium,Medium,Medium,Interview
+M38,Automotive,Detailing condition dispute,Detailer,Photos,No agreed initial condition,Guided walkaround and consent,Per job,High,Medium,Medium,Configure
+M39,Automotive,Charger outage handoff,EV facility operator,OEM console,Who owns follow-up unclear,Ticket ageing and escalation,Site contract,High,High,High,Defer
+M40,Coaching,Demo class leakage,Centre owner,Classpro,Follow-up ownership unclear,Trial-to-fee exception audit,Setup,High,Low,Medium,Configure
+M41,Coaching,Batch makeup conflicts,Training centre,LMS calendar,Capacity spread across branches,Makeup seat exchange,Monthly,High,Medium,Medium,Interview
+M42,Coaching,Faculty payout disputes,Adult training chain,Attendance sheet,Cancelled class count contested,Session acceptance and reconciliation,Branch fee,Medium,Medium,Medium,Test
+M43,Industry,Order differs from quotation,Industrial distributor,Manual comparison,Unit aliases and revisions,PO discrepancy preflight,Monthly plus pages,High,Medium,Medium,S4
+M44,Distribution,Credit notes unmatched,Multi-brand distributor,DMS and ledger,Inconsistent claim identifiers,Claims balance reconciliation,Monthly brand band,High,Medium,Medium,S5
+M45,Service,AMC evidence scattered,HVAC firm,FSM and folders,Client-specific packet requirements,Missing proof and billing index,Monthly firm,High,Medium,Medium,S1
+M46,Construction,Unapproved extra items,Specialty contractor,BOQ sheet,Approval version missing,Variation evidence log,Per active project,High,Medium,Medium,S8
+M47,Construction,Site receipts duplicated,Purchasing head,ERP goods receipts,Partial returns omitted,Three-way discrepancy list,Monthly project,High,High,Medium,Test exports
+M48,Property,Handover defects reopen,Builder QA,Snag app,Subcontractor evidence silo,Owner-only closure sample audit,Per building,High,Medium,Medium,Project only
+M49,Manufacturing,Drawing changes missed,Fabrication supervisor,PDF folder,Old versions remain in use,Revision acknowledgement kiosk,Per line,High,High,High,Avoid critical use
+M50,Manufacturing,Calibration due dates vary,QA office,Asset register,External certificates separate,Certificate collection queue,Per plant,High,Medium,High,Interview
+M51,Logistics,Original delivery papers missing,Regional carrier,TMS photo,Physical copies required,Original return manifest,Per shipment,High,Medium,Medium,Configure
+M52,Logistics,Detention claims fail,Fleet manager,Driver calls,Time evidence disputed,Dock acknowledgement ledger,Per approved trip,Medium,Medium,Medium,Test
+M53,Retail,Price tags diverge,Multi-store retailer,POS,Shelf labels stale,Offline mismatch sampling,Per outlet,High,Medium,Medium,Test
+M54,Legacy,Migration totals diverge,ERP reseller,Importer,Opening data inconsistent,Parallel reconciliation pack,Fixed conversion,High,Medium,Medium,Service
+M55,Legacy,Scheduled export stalls,Accountant group,Cloud sync,Stale reports look current,Freshness monitor and restore drill,Maintenance contract,High,Medium,Medium,Configure
+M56,AI,Hinglish missed calls,Service dispatcher,Voice platforms,Incorrect commitments,Callback draft assistant,Usage plus minimum,High,High,Medium,Defer
+M57,AI,Support triage backlog,B2B service lead,Inbox tags,Mixed language duplicates,Human-reviewed routing suggestions,Ticket band,High,Medium,Medium,Benchmark
+M58,AI,Policy versions conflict,Operations team,Shared drive,Untraceable answers,Cited internal search,Seat fee,High,High,High,Reject generic
+M59,Agriculture,Grading deduction dispute,Packhouse or FPO,Lot book,Village receipts separate,Lot-to-statement review,Season fee,Medium,Medium,High,Partner only
+M60,Government,Acceptance milestones lost,Existing government supplier,GeM and folders,Evidence spread by site,Delivery milestone register,Per contract,Medium,Medium,High,Partner only
+M61,Service,Returned hired assets disputed,Event rental operator,Delivery slip,Partial returns at night,Offline return tally and damage sign-off,Per event,Medium,Medium,Low,Interview
+M62,Manufacturing,Packaging artwork revisions,Print converter,Email PDFs,Buyer approval tied to wrong version,Revision and print release record,Monthly site,High,Medium,Medium,Interview
